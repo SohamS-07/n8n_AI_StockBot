@@ -22,7 +22,8 @@ An automated AI-powered stock analysis workflow built using n8n that retrieves m
 
 ## Workflow
 
-(screenshots/workflow.png)
+<img width="1698" height="542" alt="image" src="https://github.com/user-attachments/assets/f1dc6f25-ab01-448d-afcd-8e8078e822eb" />
+
 
 1. User sends stock query
 2. Workflow retrieves stock market data
@@ -41,7 +42,8 @@ Deployment setup:
 - Public webhook endpoint for external access
 - Persistent workflow automation environment
 
-(screenshots/telegram-chatbot.png)
+<img width="1065" height="712" alt="image" src="https://github.com/user-attachments/assets/5650666a-318b-4289-b409-a12fb6f8b1e8" />
+
 
 Run n8n:
 
